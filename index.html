@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 С Днем Рождения, Моя Любовь!</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>С Днем Рождения, Камалат! ❤️</h1>
+          <p class="subtitle" id="color-changing-text">
+        Ты мое вдохновение, мой самый яркий свет.
+    </p>
+        </header>
+
+        <section class="message-section">
+            <p>
+                Дорогая, я создал этот маленький уголок в интернете, 
+                чтобы собрать наши самые теплые воспоминания и сказать, 
+                как сильно я тебя люблю. Каждый день с тобой — это подарок.
+            </p>
+            <p>
+                Листай ниже, чтобы увидеть нашу маленькую галерею.
+            </p>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Наши Лучшие Моменты Которые Мне Нравится Вспоминать, В которых я чувствую себя любимым,важным и просто человеком который нужен кому-то, тут хоть и мало но зато сколько воспоминаний остаются в наших сердцах, я хочу всё это сохранить навсегда❤</h2>
+            <div class="photo-grid">
+                <div class="photo-item">
+                    <img src="1.jpg" alt="1" class="photo">
+                </div>
+                <div class="photo-item">
+                    <img src="2.jpg" alt="2" class="photo">
+                </div>
+                <div class="photo-item">
+                    <img src="3.jpg" alt="3" class="photo">
+                </div>
+                </div>
+        </section>
+
+        <footer>
+            <p class="signature">С любовью и навсегда, Zafar</p>
+            <p class="note"></p>
+        </footer>
+    </div>
+        <script>
+        const textElement = document.getElementById('color-changing-text');
+        const colors = ['#e91e63',  // Глубокий Розовый (Роза)
+        '#ff9800',  // Яркий Оранжевый
+        '#03a9f4',  // Небесно-Голубой
+        '#4caf50',  // Насыщенный Зеленый
+        '#9c27b0',  // Фиолетовый (Аметист)
+        '#f44336',  // Красный (Любовь)
+        '#ffeb3b',  // Желтый (Солнечный)
+        '#ffc107',  // Золотистый (Янтарь)
+        '#00bcd4',  // Бирюзовый (Морская Волна)
+        '#ff4081'   // Фуксия (Яркий Акцент)
+    ]; 
+        let colorIndex = 0; 
+        function changeColor() {
+            textElement.style.color = colors[colorIndex];
+            colorIndex++; 
+            if (colorIndex >= colors.length) {
+                colorIndex = 0;
+            }
+        }
+
+        setInterval(changeColor, 1500); 
+
+    </script>
+</body>
+</html>
